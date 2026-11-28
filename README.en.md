@@ -4,7 +4,7 @@
 
 Yezhi Translate is a Chrome extension that displays translations below webpage text and provides a dedicated PDF reader with OCR, revisions, editing, and export. It supports bilingual reading of webpages, technical material, and PDF documents.
 
-The current source version is **1.0.4**. The installable Chrome Web Store version depends on its release status.
+The current source version is **1.0.5**. The installable Chrome Web Store version depends on its release status.
 
 [Install](#install) · [Quick start](#quick-start) · [Webpages](#webpages) · [PDF reading and export](#pdf-reading-and-export) · [Translation services](#translation-services) · [Personalization](#personalization) · [Privacy and security](#privacy-and-security) · [Known limitations](#known-limitations)
 
@@ -13,7 +13,7 @@ The current source version is **1.0.4**. The installable Chrome Web Store versio
 - **Bilingual webpages**: translate pages, selections, and individual paragraphs, including dynamic content, open Shadow DOM, and accessible iframes.
 - **PDF tools**: a dedicated reader, local OCR, in-place revisions, independent editor drafts, and preserved-layout or structured-reading export.
 - **Your choice of service**: use translation services, cloud AI providers, or a compatible local endpoint, with prompts and glossary rules.
-- **Reading preferences**: five interface languages, fifteen themes with light and dark variants, and separate translation typography settings.
+- **Reading preferences**: five interface languages, sixteen themes with light and dark variants, and separate translation typography settings.
 
 ## Install
 
@@ -54,7 +54,8 @@ The source language defaults to automatic detection and the target language foll
 
 Open a local file or authorize a direct online PDF source, up to **50 MiB** per file. The reader offers thumbnails, page navigation, zoom, rotation, password entry, and original, translated, or bilingual views.
 
-- **OCR** recognizes scanned pages and mixed regions on your device. English and Simplified Chinese models are bundled; other supported models download on demand with integrity checks. Automatic source detection uses the bundled models; for other OCR languages, select the source language and prepare its model.
+- **OCR** recognizes scanned pages and mixed regions on your device. English and Simplified Chinese models are bundled; other supported models download on demand or can be imported as the exact .traineddata revision linked in the reader, with size and SHA-256 verification. Automatic source detection uses the bundled models; for other OCR languages, select the source language and prepare its model.
+- **Local resources**: the reader's Settings → Advanced settings and local resources uses a shared list for export fonts and OCR models. Each row shows the name/language, size, status, and actions; progress, errors, and retry appear on the affected resource. Downloads can be cancelled and installed resources deleted or reused offline. Font guidance is grouped below the list and collapsed by default. Export fonts match the actual text; missing fonts are reported or downloaded on demand during export. Both resource sections provide format guidance and official download links. Local TTF/OTF fonts can be imported as automatic fallbacks after validation, up to 20 MiB each, 8 fonts and 64 MiB total. Imports stay on this device; they do not add cursive shaping or bidirectional layout support.
 - **In-place revisions** let you draw, move, and resize text boxes, edit text and font styles, preview changes, and save locally.
 - **Independent drafts** support text and paragraph formatting, tables, images, find and replace, undo and redo, and local saving.
 
@@ -89,14 +90,16 @@ Local `localhost` and `127.0.0.1` endpoints require no key, but their server mus
 | Settings entry | Options |
 | --- | --- |
 | General | Default service, source language, and target language |
-| Appearance and display → Interface appearance | Interface language, system/light/dark appearance, and fifteen themes |
+| Appearance and display → Interface appearance | Interface language, system/light/dark appearance, and sixteen themes |
 | Appearance and display → Translation display | Bilingual or translation-only mode; translation font, scale, color, weight, line height, and paragraph spacing |
 | AI prompts | Styles, custom templates, favorites, history, import/export, and translation tests |
 | Glossary | Source-term protection, fixed translations, search, filters, and import/export |
-| Behavior | Automatic translation, hover behavior, floating toolbar, and shortcut switch |
+| Behavior | Automatic translation, hover behavior, floating quick menu, and shortcut switch |
 | Translation tools / About | PDF reader, version, and links to privacy, help, and the change log |
 
-**Interface appearance** supports English, Simplified Chinese, Traditional Chinese, Japanese, and Korean; other browser interface languages fall back to English. Midnight Cyan with dark appearance is the default. Every theme has light and dark variants and changes extension surfaces while preserving webpage and document paper colors.
+The floating quick menu uses one card-folding design: an entry and a connected vertical action area. It unfolds upward when space below is insufficient and scrolls internally in small windows. Translation/cancel clicks, optional hover expansion, keyboard controls, four existing actions, dragging, and saved positions remain available. Expanding does not move the entry. While translating, the brand icon remains visible inside a thin progress ring; completed, incomplete, and paused states share a solid visual style. Reduced-motion preferences are respected.
+
+**Interface appearance** supports English, Simplified Chinese, Traditional Chinese, Japanese, and Korean; other browser interface languages fall back to English. Midnight Cyan with system-following appearance is the default. The sixteen palettes are grouped into Classic, Blues & greens, Warm tones, and Reds & purples. Every theme has light and dark variants and changes extension surfaces while preserving webpage and document paper colors.
 
 **AI prompts** offers seven built-in styles, six visual preferences, and advanced instructions, with custom templates, favorites, and JSON import/export. Each custom template keeps up to five previous versions. The webpage panel and PDF toolbar offer temporary choices; running tasks retain their starting prompt configuration. Local previews send no requests. Translation tests and comparisons call your configured AI service and may incur charges. Other translation services do not use prompt templates.
 
