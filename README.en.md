@@ -4,7 +4,7 @@
 
 Yezhi Translate is a Chrome extension that displays translations below webpage text and provides a dedicated PDF reader with OCR, revisions, editing, and export. It supports bilingual reading of webpages, technical material, and PDF documents.
 
-The current source version is **1.0.5**. The installable Chrome Web Store version depends on its release status.
+The current source version is **1.0.6**. The installable Chrome Web Store version depends on its release status.
 
 [Install](#install) · [Quick start](#quick-start) · [Webpages](#webpages) · [PDF reading and export](#pdf-reading-and-export) · [Translation services](#translation-services) · [Personalization](#personalization) · [Privacy and security](#privacy-and-security) · [Known limitations](#known-limitations)
 
@@ -95,7 +95,7 @@ Local `localhost` and `127.0.0.1` endpoints require no key, but their server mus
 | AI prompts | Styles, custom templates, favorites, history, import/export, and translation tests |
 | Glossary | Source-term protection, fixed translations, search, filters, and import/export |
 | Behavior | Automatic translation, hover behavior, floating quick menu, and shortcut switch |
-| Translation tools / About | PDF reader, version, and links to privacy, help, and the change log |
+| Translation tools / About | PDF reader, version, and links to the Chrome Web Store, privacy information, help, the change log, and feedback |
 
 The floating quick menu uses one card-folding design: an entry and a connected vertical action area. It unfolds upward when space below is insufficient and scrolls internally in small windows. Translation/cancel clicks, optional hover expansion, keyboard controls, four existing actions, dragging, and saved positions remain available. Expanding does not move the entry. While translating, the brand icon remains visible inside a thin progress ring; completed, incomplete, and paused states share a solid visual style. Reduced-motion preferences are respected.
 
@@ -115,7 +115,7 @@ See the [user guide](https://cherubr.github.io/yezhiyi-public/help/en.html) for 
 - Local storage has no additional application-level encryption. Provider policies apply to submitted text. Canceling cannot recall text already received or guarantee that charges are avoided.
 - Automatic collection skips input values, password fields, editable areas, code, and marked no-translation regions. Explicit Shift translation can override webpage no-translation markers but still skips inputs, editable areas, and code.
 
-See [Privacy and data](docs/privacy-en.html) ([简体中文](docs/privacy.html)) for data flows, permissions, storage, and deletion. The project contains no advertising or telemetry code. Review invitations use local successful-task counts, timing, and invitation choices; these states are not uploaded.
+See [Privacy and data](docs/privacy-en.html) ([简体中文](docs/privacy.html)) for data flows, permissions, storage, and deletion. The project contains no advertising or telemetry code. The extension records successful-task counts, review invitation timing, and invitation choices locally without uploading them.
 
 ## Known limitations
 
