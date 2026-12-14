@@ -4,7 +4,7 @@
 
 Yezhi Translate is a Chrome extension that displays translations below webpage text and provides a dedicated PDF reader with OCR, revisions, editing, and export. It supports bilingual reading of webpages, technical material, and PDF documents.
 
-The current source version is **1.0.6**. The installable Chrome Web Store version depends on its release status.
+The current source version is **1.0.7**. The installable Chrome Web Store version depends on its release status.
 
 [Install](#install) · [Quick start](#quick-start) · [Webpages](#webpages) · [PDF reading and export](#pdf-reading-and-export) · [Translation services](#translation-services) · [Personalization](#personalization) · [Privacy and security](#privacy-and-security) · [Known limitations](#known-limitations)
 
